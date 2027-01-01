@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,PASS and exit 0 (24 rows),PASS: data/raw/practice-data.csv validated successfully (24 rows) (exit 0),PASS,tests/test_pipeline.py::test_normal_data_passes + CLI run
+T02,Missing or empty input,FAIL and exit 1 without silent fallback,ERROR: Row 2 has missing/empty value in 'status' (exit 1),PASS,tests/test_pipeline.py::test_missing_field_fails + CLI run
+T03,Constraint violation,FAIL and exit 1 on negative duration,ERROR: Row 2 has negative duration_seconds=-15.0 (exit 1),PASS,tests/test_pipeline.py::test_negative_duration_fails + CLI run
